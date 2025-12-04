@@ -1,0 +1,49 @@
+.form-container {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 400px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .donation-form label {
+    display: block;
+    margin: 10px 0 5px;
+  }
+  
+  .donation-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    background-color: #010c13;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .amount-input-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .convert-btn {
+    background-color: #030b13;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .convert-btn:hover {
+    background-color: #0d1014;
+  }
+  
